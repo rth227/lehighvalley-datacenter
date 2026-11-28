@@ -38,21 +38,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section" aria-labelledby="media">
-        <div className="wrap">
-          <div className="section-head">
-            <h2 id="media">{home.mediaTitle}</h2>
-            <p>{home.mediaBody}</p>
-          </div>
-          <div className="media-grid">
-            <MediaPlaceholder kind="photo" ratio="4 / 3" label="[Photo: proposed site]" />
-            <MediaPlaceholder kind="video" ratio="4 / 3" label="[Video: interview clip]" />
-            <MediaPlaceholder kind="photo" ratio="4 / 3" label="[Photo: public meeting]" />
-            <MediaPlaceholder kind="photo" ratio="4 / 3" label="[Photo: neighborhood]" />
-          </div>
-        </div>
-      </section>
-
       <section className="section section--tinted" aria-labelledby="timeline">
         <div className="wrap split">
           <div className="split-side">

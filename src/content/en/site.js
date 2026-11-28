@@ -12,8 +12,8 @@ export const site = {
   nav: [
     { path: '/', label: 'Our Project' },
     { path: '/impacts', label: 'Potential Impacts' },
-    { path: '/resources', label: 'Resources' },
     { path: '/human-centered-ai', label: 'Human-Centered AI' },
+    { path: '/resources', label: 'Resources' },
     { path: '/about', label: 'About us' },
   ],
 

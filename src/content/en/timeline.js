@@ -74,10 +74,17 @@ export const timeline = [
   },
   {
     date: 'October 2026',
-    type: 'today',
+    type: 'regulation',
     title: 'A second proposal comes in',
     body: 'A city official revealed that a second proposal was filed before the vote and will also be reviewed under the old rules.',
     source: { label: 'Lehigh Daily News', url: 'https://lehighdaily.com/bethlehem-passes-data-center-limits-6-1-but-two-proposals-get-in-under-old-rules/' },
+  },
+  {
+    date: 'November 2026',
+    type: 'today',
+    title: 'Bethlehem data center proposition was approved unanimously, despite resident opposition',
+    body: 'The Bethlehem Data Center propositiion was approved, desipte resident opposition.',
+    source: { label: 'Lehigh Valley Live', url: 'https://www.lehighvalleylive.com/bethlehem/2026/11/bethlehem-data-center-approved-despite-resident-opposition.html' },
   },
 ];
 

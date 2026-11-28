@@ -14,15 +14,11 @@ export const home = {
     'Resources to help everyone join the conversation',
   ],
 
-  documentaryTitle: 'The documentary',
+  documentaryTitle: 'Our Documentary',
   documentaryBody:
-    'Alongside this website, our team is making a short documentary from the interviews we recorded with ' +
-    'Bethlehem residents, local organizers, and Lehigh researchers. It will be posted here when it is finished.',
+    'Alongside this website, our team made a short documentary from the interviews we recorded with ' +
+    'Bethlehem residents, local organizers, and Lehigh professors.',
   documentaryPlaceholder: 'Documentary coming soon',
-
-  mediaTitle: 'Photos and videos',
-  mediaBody:
-    'Photos and short clips from our interviews and from the Bethlehem City Council meeting on data center rules.',
 
   timelineTitle: 'Timeline of events',
   timelineBody:

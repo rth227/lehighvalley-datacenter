@@ -9,10 +9,10 @@ export const about = {
   // photo: put a headshot in public/team/ and give its filename here
   members: [
     { name: 'Sam Tsui', role: '[description]'},
-    { name: 'Riley Hillen', role: 'Computer Science & Engineering 2027'},
-    { name: 'Andrew Sharga', role: '[description]'},
-    { name: 'Natalie Luscomb', role: '[description]'},
-    { name: 'Krista Rumpeters', role: 'Computer Science & Engineering 2027, Data Science minor', photo: 'krista-rumpeters.jpg' },
+    { name: 'Riley Hillen', role: 'Computer Science & Engineering 2027', photo: 'riley-hillen.jpg'},
+    { name: 'Andrew Sharga', role: 'Cognitive Science 2027', photo: 'andrew-sharga.jpeg'},
+    { name: 'Natalie Luscomb', role: 'Civil Engineering 2027'},
+    { name: 'Krista Rumpeters', role: 'Computer Science & Engineering 2027, Data Science Minor', photo: 'krista-rumpeters.jpg' },
   ],
 
   thanksTitle: 'Thank you!',
