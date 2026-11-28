@@ -2,8 +2,8 @@
 // replace anything in brackets with real information
 
 export const site = {
-  projectTitle: 'Data Centers in Local Communities',
-  tagline: 'Data Centers and the Lehigh Valley',
+  projectTitle: 'Data Centers in Bethlehem',
+  tagline: 'Highlighting Voices in Local Communities',
   university: 'Lehigh University',
   course: 'COMM 351: Human-Centered AI: Engagement, Empathy and Ethics',
   semester: 'Fall 2026',
