@@ -162,10 +162,6 @@ main:focus { outline: none; }
 }
 
 .brand { display: flex; align-items: center; gap: 0.75rem; color: var(--ink); text-decoration: none; }
-.brand-mark { width: 2.25rem; height: 2.25rem; flex: none; }
-.brand-mark rect { fill: var(--river); }
-.brand-mark path { stroke: var(--paper); stroke-width: 2.5; fill: none; stroke-linecap: round; }
-.brand-mark circle { fill: var(--star); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
 .brand-title { font-family: var(--font-head); font-weight: 600; font-size: 1.15rem; }
 .brand-tagline { font-size: 0.85rem; color: var(--muted); }

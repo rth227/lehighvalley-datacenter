@@ -38,11 +38,6 @@ export default function Header() {
     <header ref={ref} className={className}>
       <div className="header-top wrap">
         <Link to="/" className="brand">
-          <svg className="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-            <rect width="32" height="32" rx="7" />
-            <path d="M4 21c4-3 8-3 12 0s8 3 12 0" />
-            <circle cx="16" cy="11" r="3.5" />
-          </svg>
           <span className="brand-text">
             <span className="brand-title">{site.projectTitle}</span>
             <span className="brand-tagline">{site.tagline}</span>
