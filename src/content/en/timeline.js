@@ -12,8 +12,8 @@ export const timeline = [
   {
     date: 'August 2026',
     type: 'development',
-    title: 'Industrial Drive project proposed',
-    body: 'Boyle Construction, Paxos, and Tensor IQ submitted a proposal for a data center in Bethlehem.',
+    title: 'Route 22 data center proposed',
+    body: 'Boyle Construction, Paxos, and Tensor IQ submitted a proposal for a data center at 2184 Industrial Drive, near Route 22 in Bethlehem.',
     source: { label: 'The Comenian', url: 'https://comenian.org/15309/opinions/data-centers-deserting-our-backyard/' },
   },
   {

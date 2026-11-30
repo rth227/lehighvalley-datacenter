@@ -9,7 +9,7 @@ export default function HumanCenteredAI() {
 
   return (
     <>
-      <PageIntro title={hcai.title} intro={hcai.intro} wide />
+      <PageIntro title={hcai.title} intro={hcai.intro} />
       <section className="section">
         <div className="wrap hcai-steps">
           {hcai.sections.map((s, i) => (

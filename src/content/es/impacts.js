@@ -272,26 +272,30 @@ export const impacts = {
       summary:
         'Los centros de datos pueden ser ruidosos. Sus sistemas de enfriamiento funcionan las 24 horas, y sus ' +
         'generadores diésel de respaldo se prueban con regularidad y funcionan durante los cortes de electricidad. ' +
-        'Cuánto afecta una instalación específica a sus vecinos depende de su diseño, sus equipos y su distancia de ' +
-        'las viviendas.',
+        'Esos generadores también pueden aumentar la contaminación del aire local, y las primeras investigaciones ' +
+        'sugieren que las instalaciones grandes podrían calentar el suelo a su alrededor. Cuánto afecta una ' +
+        'instalación específica a sus vecinos depende de su diseño, sus equipos y su distancia de las viviendas.',
       points: [
         'Un experto en derecho energético de Penn State escribe que el ruido de los centros de datos proviene ' +
           'principalmente de los sistemas de enfriamiento y los generadores diésel, y que las emisiones de los ' +
           'generadores diésel pueden aumentar la contaminación del aire local y empeorar el asma.',
+        'Un estudio publicado en marzo de 2026 encontró que el suelo alrededor de los centros de datos se calentó en ' +
+          'un promedio de unos 3.6 °F (2 °C) después de que empezaron a funcionar. Es una prepublicación, lo que ' +
+          'significa que otros científicos todavía no lo han revisado, y midió la temperatura de la superficie del ' +
+          'suelo desde satélites, no la del aire.',
         'El proyecto de ley de Bethlehem sobre centros de datos (Bill 28-2026) limita el ruido en el límite de la ' +
           'propiedad a 60 decibelios durante el día y 55 por la noche. También exige estudios de sonido antes de la ' +
           'construcción y después de la apertura, un estudio de vibración, un estudio de iluminación y un plan para ' +
           'manejar el calor residual.',
         'Estas reglas se aplican a las propuestas presentadas después de la votación del Concejo Municipal en octubre ' +
-          'de 2026. La propuesta de Industrial Drive se presentó antes de la votación, así que se revisa bajo las ' +
-          'reglas anteriores.',
-        'Un estudio encontró que los centros de datos elevaron la temperatura del aire cercano en un promedio de ' +
-          '3.6 °F (unos 2 °C). Es una prepublicación, lo que significa que otros científicos todavía no lo han revisado.',
-        'No hemos encontrado ningún estudio público de ruido o calidad del aire para la propuesta de Bethlehem.',
+          'de 2026. La propuesta de la Ruta 22 se presentó antes de la votación, así que se revisa bajo las reglas ' +
+          'anteriores.',
+        'No hemos encontrado ningún estudio público de ruido o calidad del aire para la propuesta de la Ruta 22.',
       ],
       clipsIntro:
-        'El ruido surgió en varias de nuestras entrevistas. Travis Pantaleo describe lo que los vecinos podrían notar ' +
-        'además del agua, como los generadores de respaldo, y la Dra. Kallie Pearl, residente de Hellertown, piensa en ' +
+        'El ruido surgió en varias de nuestras entrevistas. Travis Pantaleo dice que el ruido, la vibración y el ' +
+        'calor reciben menos atención que el agua, pero que serán una parte importante de cualquier centro de datos, ' +
+        'incluidos sus ruidosos generadores de respaldo. La Dra. Kallie Pearl, residente de Hellertown, piensa en ' +
         'cómo el sonido y la luz podrían afectar a la fauna silvestre.',
       clips: [
         {
@@ -318,6 +322,10 @@ export const impacts = {
         {
           label: 'Penn State Institutes of Energy and the Environment, "How Pennsylvania towns are protecting themselves from the noise, heat and utility costs of massive data centers" (11 de junio de 2026)',
           url: 'https://iee.psu.edu/news/how-pennsylvania-towns-are-protecting-themselves-noise-heat-and-utility-costs-massive-data',
+        },
+        {
+          label: 'Marinoni et al., "The data heat island effect: quantifying the impact of AI data centers in a warming world", prepublicación en arXiv (marzo de 2026)',
+          url: 'https://doi.org/10.48550/arXiv.2603.20897',
         },
         {
           label: 'Ciudad de Bethlehem, Bill 28-2026: enmienda a la ordenanza de zonificación para centros de datos',

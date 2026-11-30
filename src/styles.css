@@ -379,7 +379,8 @@ main:focus { outline: none; }
   .hcai-step--single .clip-grid { grid-template-columns: 1fr; }
   .hcai-step--single .clips-intro { margin-bottom: 0; }
 }
-.page-intro--wide .lead { max-width: none; }
+/* intro text runs the full page width, lined up with the content below */
+.page-intro .lead { max-width: none; }
 /* community response (inside the Human-Centered AI page) matches the full-width step text */
 #community-response .community-intro .lead,
 #community-response .section-head p { max-width: none; }

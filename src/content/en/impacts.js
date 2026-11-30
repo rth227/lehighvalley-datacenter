@@ -263,24 +263,29 @@ export const impacts = {
       // facts checked 2026-11-25 against the Penn State IEE article and the Bill 28-2026 text posted by the city
       summary:
         'Data centers can be loud. Their cooling systems run around the clock, and their backup diesel generators ' +
-        'are tested regularly and run during power outages. How much a specific facility affects its neighbors ' +
-        'depends on its design, its equipment, and how far it is from homes.',
+        'are tested regularly and run during power outages. Those generators can also add to local air pollution, ' +
+        'and early research suggests large facilities may warm the ground around them. How much a specific facility ' +
+        'affects its neighbors depends on its design, its equipment, and how far it is from homes.',
+      // order: general effects (noise, air, heat), then Bethlehem's rules, then the Route 22 proposal, then what is unknown
       points: [
         'A Penn State energy law expert writes that data center noise comes mostly from cooling systems and diesel ' +
           'generators, and that emissions from diesel generators can add to local air pollution and worsen asthma.',
+        // arXiv 2603.20897 (Marinoni et al., March 2026), cited by the Penn State article. it measured land surface
+        // temperature from satellites, not air temperature, so don't call it air temperature. checked 2026-11-30
+        'A study posted in March 2026 found that the ground around data centers warmed by an average of about 3.6°F ' +
+          '(2°C) after they began operating. It is a preprint, which means it has not yet been reviewed by other ' +
+          'scientists, and it measured the temperature of the ground surface from satellites, not the air.',
         'Bethlehem’s data center bill (Bill 28-2026) limits noise at the property line to 60 decibels during the day ' +
           'and 55 at night. It also requires sound studies before construction and after opening, a vibration study, ' +
           'a lighting study, and a plan for managing waste heat.',
-        'These rules apply to proposals filed after City Council’s October 2026 vote. The Industrial Drive proposal ' +
-          'was filed before the vote, so it is reviewed under the older rules.',
-        'One study found that data centers raised nearby air temperatures by an average of 3.6°F. It is a preprint, ' +
-          'which means it has not yet been reviewed by other scientists.',
-        'We have not found a public noise or air quality study for the Bethlehem proposal.',
+        'These rules apply to proposals filed after City Council’s October 2026 vote. The Route 22 proposal was ' +
+          'filed before the vote, so it is reviewed under the older rules.',
+        'We have not found a public noise or air quality study for the Route 22 proposal.',
       ],
       clipsIntro:
-        'Noise came up in several of our interviews. Travis Pantaleo describes what neighbors might notice beyond ' +
-        'water, including backup generators, and Dr. Kallie Pearl, a Hellertown resident, thinks about how sound and ' +
-        'light could affect wildlife.',
+        'Noise came up in several of our interviews. Travis Pantaleo says noise, vibration, and heat get less ' +
+        'attention than water but will be a major part of any data center, including its loud backup generators. ' +
+        'Dr. Kallie Pearl, a Hellertown resident, thinks about how sound and light could affect wildlife.',
       clips: [
         {
           file: 'impacts-environment-watershed-noise.mp4',
@@ -306,6 +311,10 @@ export const impacts = {
         {
           label: 'Penn State Institutes of Energy and the Environment, "How Pennsylvania towns are protecting themselves from the noise, heat and utility costs of massive data centers" (June 11, 2026)',
           url: 'https://iee.psu.edu/news/how-pennsylvania-towns-are-protecting-themselves-noise-heat-and-utility-costs-massive-data',
+        },
+        {
+          label: 'Marinoni et al., "The data heat island effect: quantifying the impact of AI data centers in a warming world," arXiv preprint (March 2026)',
+          url: 'https://doi.org/10.48550/arXiv.2603.20897',
         },
         {
           label: 'City of Bethlehem, Bill 28-2026: Amending the zoning ordinance for data centers',
