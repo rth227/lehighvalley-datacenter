@@ -16,7 +16,9 @@ export const impacts = {
       title: 'La electricidad y la red eléctrica',
       summary:
         'Los centros de datos necesitan mucha electricidad para funcionar las 24 horas del día. En Bethlehem, se ' +
-        'propone un centro de datos en 2184 Industrial Drive, cerca de la Ruta 22. Está en revisión, no aprobado.',
+        'planea un centro de datos en 2184 Industrial Drive, cerca de la Ruta 22. La Comisión de Planificación de la ' +
+        'ciudad aprobó su plan, con condiciones, el 12 de noviembre de 2026. Los permisos de construcción todavía ' +
+        'dependen de las aprobaciones estatales de alcantarillado y aguas pluviales.',
       points: [
         'Los desarrolladores estiman que, en su momento de mayor demanda, usaría unos 120 megavatios, ' +
           'aproximadamente el 1.5 % de lo que usa todo el sistema de PPL en su pico. La mayor parte vendría de la red ' +
@@ -54,6 +56,10 @@ export const impacts = {
         },
       ],
       sources: [
+        {
+          label: 'Lehigh Daily, "Bethlehem Planning Commission approves Route 22 data center plan 5-0" (13 de nov. de 2026)',
+          url: 'https://lehighdaily.com/bethlehem-planning-commission-approves-route-22-data-center-plan-5-0/',
+        },
         {
           label: 'Lehigh Daily, "Bethlehem\'s Route 22 data center to face public comment" (6 de nov. de 2026)',
           url: 'https://lehighdaily.com/bethlehems-route-22-data-center-to-face-public-comment/',
@@ -143,7 +149,7 @@ export const impacts = {
       title: 'El terreno, la zonificación y los vecindarios',
       summary:
         'Dónde se construye un centro de datos, y qué tan cerca está de las viviendas, determina quién siente sus ' +
-        'efectos. La propuesta de la Ruta 22 todavía está en revisión.',
+        'efectos. La Comisión de Planificación aprobó el plan de la Ruta 22, con condiciones, en noviembre de 2026.',
       points: [
         'La propuesta de la Ruta 22 reemplazaría un edificio industrial existente en unos 6.8 acres con un edificio de ' +
           'dos pisos y unos 60 pies de altura, además de una subestación eléctrica. Los planificadores regionales le ' +
@@ -185,6 +191,10 @@ export const impacts = {
         },
       ],
       sources: [
+        {
+          label: 'Lehigh Daily, "Bethlehem Planning Commission approves Route 22 data center plan 5-0" (13 de nov. de 2026)',
+          url: 'https://lehighdaily.com/bethlehem-planning-commission-approves-route-22-data-center-plan-5-0/',
+        },
         {
           label: 'Lehigh Daily, "Bethlehem\'s Route 22 data center to face public comment" (6 de nov. de 2026)',
           url: 'https://lehighdaily.com/bethlehems-route-22-data-center-to-face-public-comment/',

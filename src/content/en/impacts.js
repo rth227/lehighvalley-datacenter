@@ -13,10 +13,11 @@ export const impacts = {
     {
       id: 'power',
       title: 'Electricity and the power grid',
-      // facts checked 2026-11-10. status is in the wording ("the developers estimate", "the state says") instead of labels.
+      // facts checked 2026-11-10; approval status updated 2026-11-30. status is in the wording ("the developers estimate", "the state says") instead of labels.
       summary:
-        'Data centers need a lot of electricity to run around the clock. In Bethlehem, a data center is proposed at ' +
-        '2184 Industrial Drive, near Route 22. It is under review, not approved.',
+        'Data centers need a lot of electricity to run around the clock. In Bethlehem, a data center is planned at ' +
+        '2184 Industrial Drive, near Route 22. The city Planning Commission approved its plan, with conditions, on ' +
+        'Nov. 12, 2026. Building permits still wait on state sewer and stormwater approvals.',
       points: [
         'The developers estimate that at its busiest it would use about 120 megawatts, roughly 1.5% of what PPL\'s ' +
           'whole system uses at peak. Most would come from the grid, with some from gas generators on site.',
@@ -52,6 +53,10 @@ export const impacts = {
       ],
       // all checked 2026-11-10
       sources: [
+        {
+          label: 'Lehigh Daily, "Bethlehem Planning Commission approves Route 22 data center plan 5-0" (Nov. 13, 2026)',
+          url: 'https://lehighdaily.com/bethlehem-planning-commission-approves-route-22-data-center-plan-5-0/',
+        },
         {
           label: 'Lehigh Daily, "Bethlehem\'s Route 22 data center to face public comment" (Nov. 6, 2026)',
           url: 'https://lehighdaily.com/bethlehems-route-22-data-center-to-face-public-comment/',
@@ -136,10 +141,10 @@ export const impacts = {
     {
       id: 'land',
       title: 'Land, zoning, and neighborhoods',
-      // facts checked 2026-11-10. status is in the wording instead of labels.
+      // facts checked 2026-11-10; approval status updated 2026-11-30. status is in the wording instead of labels.
       summary:
-        'Where a data center is built, and how close it is to homes, shapes who feels its effects. The Route 22 ' +
-        'proposal is still under review.',
+        'Where a data center is built, and how close it is to homes, shapes who feels its effects. The Planning ' +
+        'Commission approved the Route 22 plan, with conditions, in November 2026.',
       points: [
         'The Route 22 proposal would replace an existing industrial building on about 6.8 acres with a two-story, ' +
           'roughly 60-foot-tall building and an electrical substation. Regional planners gave it conditional support as ' +
@@ -178,6 +183,10 @@ export const impacts = {
       ],
       // all checked 2026-11-10
       sources: [
+        {
+          label: 'Lehigh Daily, "Bethlehem Planning Commission approves Route 22 data center plan 5-0" (Nov. 13, 2026)',
+          url: 'https://lehighdaily.com/bethlehem-planning-commission-approves-route-22-data-center-plan-5-0/',
+        },
         {
           label: 'Lehigh Daily, "Bethlehem\'s Route 22 data center to face public comment" (Nov. 6, 2026)',
           url: 'https://lehighdaily.com/bethlehems-route-22-data-center-to-face-public-comment/',

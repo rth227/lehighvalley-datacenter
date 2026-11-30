@@ -27,7 +27,7 @@ export const resources = {
       description: 'Cobertura de las reuniones, votaciones y propuestas de Bethlehem a medida que ocurrieron.',
       items: [
         { label: 'Los planificadores de Bethlehem hacen avanzar nuevas regulaciones para centros de datos', source: 'WFMZ 69News', date: 'Ago. 2026', url: 'https://www.wfmz.com/news/area/lehighvalley/northampton-county/bethlehem-area/bethlehem-planners-forward-new-data-center-regulations/article_e388ae42-cd35-4856-ad71-6dbf27025348.html' },
-        { label: 'Bethlehem considera nuevas reglas para el futuro desarrollo de centros de datos', source: 'NBC10 Philadelphia', date: 'Oct. 2026', url: 'https://www.nbcphiladelphia.com/news/local/bethlehem-considers-new-rules-for-future-data-center-development/4475204/' },
+        { label: 'Bethlehem aprueba nuevas reglas para el futuro desarrollo de centros de datos', source: 'NBC10 Philadelphia', date: 'Oct. 2026', url: 'https://www.nbcphiladelphia.com/news/local/bethlehem-considers-new-rules-for-future-data-center-development/4475204/' },
         { label: 'El Concejo Municipal de Bethlehem celebra una audiencia pública sobre centros de datos', source: 'The Brown and White', date: 'Oct. 2026', url: 'https://thebrownandwhite.com/2026/10/07/bethlehem-city-council-holds-public-hearing-on-data-centers-and-passes-zoning-ordinance-amendments/' },
         { label: 'El Concejo Municipal de Bethlehem aprueba enmiendas sobre centros de datos; se presenta un segundo plan bajo las reglas anteriores', source: 'WFMZ-TV 69 News', date: 'Oct. 2026', url: 'https://www.wfmz.com/news/local_government/city_township_county_councils/bethlehem-city-council-oks-data-center-amendments-second-plan-submitted-under-previous-rules/article_a611945d-eac9-4f42-9c9f-d4cb13821a3d.html' },
         { label: 'El centro de datos de la Ruta 22 en Bethlehem se someterá a comentarios del público', source: 'Lehigh Daily News', date: 'Nov. 2026', url: 'https://lehighdaily.com/bethlehems-route-22-data-center-to-face-public-comment/' },
@@ -40,7 +40,7 @@ export const resources = {
       items: [
         { label: 'Cientos llenan una audiencia sobre un centro de datos en el Valle de Lehigh, pero los envían a casa cuando la junta hace una pausa', source: 'Lehigh Valley Live', date: 'Oct. 2026', url: 'https://www.lehighvalleylive.com/news/2026/10/hundreds-pack-lehigh-valley-data-center-hearing-only-to-be-sent-home-as-board-hits-pause.html' },
         { label: 'Air Products abandona su plan de centro de datos en su antigua sede de Upper Macungie', source: 'Lehigh Valley Public Media', date: 'Ago. 2026', url: 'https://www.lehighvalleypublicmedia.org/news/all/air-products-abandons-plan-for-data-center-at-former-upper-macungie-headquarters/' },
-        { label: 'Planificadores regionales revisan propuestas de centros de datos en Bethlehem y Allentown', source: 'Yahoo News', date: 'Sept. 2026', url: 'https://www.yahoo.com/news/articles/latest-planning-reviews-data-center-103116141.html' },
+        { label: 'Lo que dicen las revisiones de planificación más recientes sobre las propuestas de centros de datos en Allentown y Bethlehem', source: 'LehighValleyLive (vía Yahoo News)', date: 'Sept. 2026', url: 'https://www.yahoo.com/news/articles/latest-planning-reviews-data-center-103116141.html' },
       ],
     },
     {
