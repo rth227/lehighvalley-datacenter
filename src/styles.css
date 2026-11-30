@@ -301,6 +301,22 @@ main:focus { outline: none; }
 .resource-list a { font-weight: 600; }
 .resource-list span { font-size: 0.875rem; color: var(--canal); }
 
+/* human-centered ai: sections stacked as numbered steps */
+.page-intro .lead + .lead { margin-top: -0.25rem; }
+.hcai-step { padding-block: clamp(2.5rem, 5vw, 3.5rem); border-top: 1px solid var(--line); }
+.hcai-step:first-child { padding-top: 0; border-top: 0; }
+.hcai-step:last-child { padding-bottom: 0; }
+.hcai-step-text { max-width: 46rem; }
+.hcai-step-num {
+  font-family: var(--font-head); font-size: 0.95rem; font-weight: 600; letter-spacing: 0.08em;
+  color: var(--canal); margin-bottom: 0.4rem;
+}
+.hcai-step .clips-intro { margin: 1.5rem 0 1.5rem; padding-left: 1rem; border-left: 3px solid var(--canal); }
+.hcai-step .clip-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); margin-bottom: 0; }
+@media (min-width: 860px) {
+  .hcai-step .clip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+}
+
 .prose-sections { display: grid; gap: 2.5rem 4rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
 
 .team { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); }

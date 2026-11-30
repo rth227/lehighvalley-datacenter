@@ -11,14 +11,17 @@ export default function HumanCenteredAI() {
     <>
       <PageIntro title={hcai.title} intro={hcai.intro} />
       <section className="section">
-        <div className="wrap prose-sections">
+        <div className="wrap hcai-steps">
           {hcai.sections.map((s, i) => (
-            <article key={i}>
-              <h2>{s.title}</h2>
-              <p>{s.body}</p>
+            <article key={i} className="hcai-step">
+              <div className="hcai-step-text">
+                <p className="hcai-step-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</p>
+                <h2>{s.title}</h2>
+                <p>{s.body}</p>
+                {s.clips?.length > 0 && s.clipsIntro && <p className="clips-intro">{s.clipsIntro}</p>}
+              </div>
               {s.clips?.length > 0 && (
                 <>
-                  {s.clipsIntro && <p className="clips-intro">{s.clipsIntro}</p>}
                   <div className="clip-grid">
                     {s.clips.map((c) => (
                       <Clip key={c.file} clip={c} />
