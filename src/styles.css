@@ -123,6 +123,37 @@ main:focus { outline: none; }
   z-index: 20;
   background: var(--paper);
   border-bottom: 1px solid var(--line);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* home page: header floats over the hero video (see Header.jsx), white text while see-through */
+.site-header--overlay { position: fixed; left: 0; right: 0; }
+.site-header--overlay:not(.is-solid) { background: transparent; border-bottom-color: transparent; }
+/* dark fade that travels with the see-through header so the links stay readable over any part of the video */
+.site-header--overlay::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: calc(100% + 5rem);
+  z-index: -1; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(6, 16, 22, 0.8) 0%, rgba(6, 16, 22, 0.5) 55%, rgba(6, 16, 22, 0) 100%);
+  transition: opacity 0.3s ease;
+}
+.site-header--overlay.is-solid::before { opacity: 0; }
+.site-header--overlay.is-solid { box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12); }
+.site-header--overlay:not(.is-solid) .brand,
+.site-header--overlay:not(.is-solid) .tabs a,
+.site-header--overlay:not(.is-solid) .tabs a:hover,
+.site-header--overlay:not(.is-solid) .lang-switch button { color: #fff; }
+.site-header--overlay:not(.is-solid) .brand-tagline { color: rgba(255, 255, 255, 0.8); }
+.site-header--overlay:not(.is-solid) .tabs a { color: rgba(255, 255, 255, 0.85); text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5); }
+.site-header--overlay:not(.is-solid) .tabs a.active { color: #fff; }
+.site-header--overlay:not(.is-solid) .lang-switch { border-color: rgba(255, 255, 255, 0.45); }
+.site-header--overlay:not(.is-solid) .lang-switch button[aria-pressed='true'] { background: #fff; color: #10232d; }
+.site-header--overlay .brand,
+.site-header--overlay .brand-tagline,
+.site-header--overlay .tabs a,
+.site-header--overlay .lang-switch,
+.site-header--overlay .lang-switch button { transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .site-header, .site-header--overlay * { transition: none !important; }
 }
 
 .header-top {
@@ -162,8 +193,36 @@ main:focus { outline: none; }
 .tabs li:first-child a { padding-left: 0; }
 
 /* sections */
-.hero { padding-top: clamp(1.5rem, 3vw, 2.5rem); }
-.hero-grid { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); align-items: start; margin-top: 1.5rem; }
+.hero-grid { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); align-items: start; margin-top: clamp(1.75rem, 4vw, 2.75rem); }
+
+/* home page: drone video with the title on top. text is always white over the video,
+   in light and dark mode, with a dark gradient behind it for contrast */
+.hero-media {
+  position: relative; overflow: hidden; background: #0b1820;
+  height: clamp(28rem, 86svh, 52rem);
+  display: flex; flex-direction: column; justify-content: flex-end;
+}
+.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-media-shade {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(to top, rgba(6, 16, 22, 0.88) 0%, rgba(6, 16, 22, 0.55) 40%, rgba(6, 16, 22, 0.1) 75%);
+}
+.hero-media-text { position: relative; padding-bottom: clamp(3.75rem, 8vw, 5rem); }
+.hero-media-text h1 { color: #fff; margin: 0; max-width: 20ch; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45); }
+.hero-media-bar {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding-block: 0.9rem;
+}
+.hero-media-caption { font-size: 0.8rem; color: rgba(255, 255, 255, 0.8); }
+.hero-media-toggle {
+  flex: none; font: inherit; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+  color: #fff; background: rgba(6, 16, 22, 0.55); border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px; padding: 0.35rem 0.9rem;
+}
+.hero-media-toggle:hover { background: rgba(6, 16, 22, 0.8); }
+.hero-media-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .hero h1 { max-width: 24ch; }
 .hero-context { color: var(--muted); max-width: none; margin-top: 1rem; }
 .hero-points {

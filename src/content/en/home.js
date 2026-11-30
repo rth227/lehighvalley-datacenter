@@ -2,6 +2,13 @@
 
 export const home = {
   heroTitle: 'What’s happening with data centers in Bethlehem?',
+  // background video behind the title. file lives in public/clips/, with a .jpg still of the same name
+  heroVideo: {
+    file: 'home-hero-steelstacks.mp4',
+    caption: 'Drone view of SteelStacks and the Lehigh River, Bethlehem',
+    pauseLabel: 'Pause video',
+    playLabel: 'Play video',
+  },
   heroBody: [
     'What happens when data centers are proposed in local communities? Our project, both a student-made documentary and an educational website, shares the voices and opinions of the people who live and work in Bethlehem. We interviewed residents, local officials, and people in the industry because we believe everyone deserves to understand what’s happening in their community and to have a place in the conversation.',
   ],

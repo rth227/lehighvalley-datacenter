@@ -1,6 +1,7 @@
 import { useContent } from '../i18n/LanguageContext.jsx';
 import MediaPlaceholder from '../components/MediaPlaceholder.jsx';
 import Timeline from '../components/Timeline.jsx';
+import HeroVideo from '../components/HeroVideo.jsx';
 
 export default function Home() {
   const { content } = useContent();
@@ -9,8 +10,8 @@ export default function Home() {
   return (
     <>
       <section className="hero">
+        <HeroVideo title={home.heroTitle} video={home.heroVideo} />
         <div className="wrap">
-          <h1>{home.heroTitle}</h1>
           <div className="hero-grid">
             <p className="lead">{home.heroBody}</p>
             <ul className="hero-points">

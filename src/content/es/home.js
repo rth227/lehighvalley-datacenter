@@ -2,6 +2,12 @@
 
 export const home = {
   heroTitle: '¿Qué está pasando con los centros de datos en Bethlehem?',
+  heroVideo: {
+    file: 'home-hero-steelstacks.mp4',
+    caption: 'Vista aérea de SteelStacks y el río Lehigh, Bethlehem',
+    pauseLabel: 'Pausar video',
+    playLabel: 'Reproducir video',
+  },
   heroBody: [
     '¿Qué pasa cuando se proponen centros de datos en las comunidades locales? Nuestro proyecto, que es a la vez un documental hecho por estudiantes y un sitio web educativo, comparte las voces y opiniones de las personas que viven y trabajan en Bethlehem. Entrevistamos a residentes, funcionarios locales y personas de la industria porque creemos que todos merecen entender lo que está pasando en su comunidad y tener un lugar en la conversación.',
   ],
