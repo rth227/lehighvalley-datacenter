@@ -10,7 +10,7 @@ export default function Timeline() {
 
   return (
     <div className="timeline-block">
-      <ul className="timeline-legend" aria-label="Legend">
+      <ul className="timeline-legend" aria-label={content.site.timelineLegendLabel}>
         {Object.entries(timelineLegend).map(([type, label]) => (
           <li key={type}>
             <span className={`dot dot--${type}`} aria-hidden="true" />

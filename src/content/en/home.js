@@ -45,7 +45,7 @@ export const home = {
     },
     {
       question: 'How are people being impacted?',
-      answer: 'Data centers can bring tax revenue, but most of the jobs come during construction, and they raise concerns about energy and water use, utility bills, noise, and local heat. See our Community page to hear how Bethlehem residents feel about it.',
+      answer: 'Data centers can bring tax revenue, but most of the jobs come during construction, and they raise concerns about energy and water use, utility bills, noise, and local heat. See the Community Response section of our Human-Centered AI page to hear how Bethlehem residents feel about it.',
     },
     {
       question: 'What say does the community have?',

@@ -35,6 +35,10 @@ export default function Clip({ clip }) {
       </figcaption>
       <details className="clip-transcript">
         <summary>{content.site.clipTranscript}</summary>
+        {/* only set in translated languages: the video is still in English */}
+        {content.site.translatedTranscript && (
+          <p className="translated-note">{content.site.translatedTranscript}</p>
+        )}
         <p>{clip.transcript}</p>
       </details>
     </figure>

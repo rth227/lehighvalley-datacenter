@@ -1,7 +1,7 @@
 import { useContent } from '../i18n/LanguageContext.jsx';
 
 // make this true once src/content/es exists
-const SPANISH_READY = false;
+const SPANISH_READY = true;
 
 export default function LanguageSwitch() {
   const { lang, setLang, content } = useContent();

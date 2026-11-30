@@ -12,7 +12,7 @@ export default function Footer() {
           <p>{site.tagline}</p>
         </div>
         <div>
-          <p className="footer-label">Created by</p>
+          <p className="footer-label">{site.createdBy}</p>
           <p>{site.team.join(', ')}</p>
         </div>
         <div>

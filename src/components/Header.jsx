@@ -22,7 +22,7 @@ export default function Header() {
         </Link>
         <LanguageSwitch />
       </div>
-      <nav className="tabs" aria-label="Main">
+      <nav className="tabs" aria-label={content.site.navLabel}>
         <ul className="wrap">
           {site.nav.map((item) => (
             <li key={item.path}>

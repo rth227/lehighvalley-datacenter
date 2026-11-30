@@ -29,14 +29,14 @@ export const hcai = {
         'much of this a single facility causes depends on its design, and much about the Bethlehem proposal is ' +
         'still unknown. Our Potential Impacts page covers each of these in more detail, with sources.',
       clipsIntro:
-        'For many people we spoke with, the environment was the first concern. Prof. Pearl reflects on what it ' +
+        'For many people we spoke with, the environment was the first concern. Dr. Pearl reflects on what it ' +
         'means to have AI’s footprint close to home, and Joel Atkinson names the local impacts he worries about ' +
         'most.',
       clips: [
         {
           // cut from pearlinterviewedited.mp4, 3:24 to 3:54
           file: 'hcai-physical-pearl-data-clean.mp4',
-          speaker: 'Prof. Kallie Pearl',
+          speaker: 'Dr. Kallie Pearl',
           role: 'Computer Science professor, Lehigh University; Hellertown resident',
           label: 'Personal perspective',
           title: '“People think data is clean”',

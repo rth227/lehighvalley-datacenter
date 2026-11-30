@@ -12,7 +12,7 @@ export default function Impacts() {
       <PageIntro title={impacts.title} intro={impacts.intro} />
       <section className="section">
         <div className="wrap split">
-          <nav className="split-side jump-links" aria-label="Topics on this page">
+          <nav className="split-side jump-links" aria-label={content.site.impactsTopicsLabel}>
             <ul>
               {impacts.topics.map((t) => (
                 <li key={t.id}>

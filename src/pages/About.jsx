@@ -4,7 +4,7 @@ import MediaPlaceholder from '../components/MediaPlaceholder.jsx';
 
 export default function About() {
   const { content } = useContent();
-  const { about, site } = content;
+  const { about } = content;
 
   return (
     <>
@@ -17,7 +17,7 @@ export default function About() {
             {about.members.map((m, i) => (
               <li key={i}>
                 {m.photo ? (
-                  <img className="team-photo" src={`/team/${m.photo}`} alt={`Headshot of ${m.name}`} />
+                  <img className="team-photo" src={`/team/${m.photo}`} alt={`${content.site.headshotAlt} ${m.name}`} />
                 ) : (
                   <MediaPlaceholder kind="photo" ratio="1 / 1" label="[Headshot]" />
                 )}
@@ -35,12 +35,6 @@ export default function About() {
           <article>
             <h2>{about.thanksTitle}</h2>
             <p>{about.thanksBody}</p>
-          </article>
-          <article>
-            <h2>{about.contactTitle}</h2>
-            <p>
-              {about.contactBody} <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
-            </p>
           </article>
         </div>
       </section>

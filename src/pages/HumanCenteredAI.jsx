@@ -9,11 +9,12 @@ export default function HumanCenteredAI() {
 
   return (
     <>
-      <PageIntro title={hcai.title} intro={hcai.intro} />
+      <PageIntro title={hcai.title} intro={hcai.intro} wide />
       <section className="section">
         <div className="wrap hcai-steps">
           {hcai.sections.map((s, i) => (
-            <article key={i} className="hcai-step">
+            // a step with a single video puts the text and video side by side
+            <article key={i} className={s.clips?.length === 1 ? 'hcai-step hcai-step--single' : 'hcai-step'}>
               <div className="hcai-step-text">
                 <p className="hcai-step-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</p>
                 <h2>{s.title}</h2>

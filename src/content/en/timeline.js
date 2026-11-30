@@ -82,8 +82,8 @@ export const timeline = [
   {
     date: 'November 2026',
     type: 'today',
-    title: 'Bethlehem data center proposition was approved unanimously, despite resident opposition',
-    body: 'The Bethlehem Data Center propositiion was approved, desipte resident opposition.',
+    title: 'Bethlehem data center proposal approved unanimously, despite resident opposition',
+    body: 'The Bethlehem data center proposal was approved, despite resident opposition.',
     source: { label: 'Lehigh Valley Live', url: 'https://www.lehighvalleylive.com/bethlehem/2026/11/bethlehem-data-center-approved-despite-resident-opposition.html' },
   },
 ];

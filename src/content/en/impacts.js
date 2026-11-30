@@ -279,7 +279,7 @@ export const impacts = {
       ],
       clipsIntro:
         'Noise came up in several of our interviews. Travis Pantaleo describes what neighbors might notice beyond ' +
-        'water, including backup generators, and Prof. Kallie Pearl, a Hellertown resident, thinks about how sound and ' +
+        'water, including backup generators, and Dr. Kallie Pearl, a Hellertown resident, thinks about how sound and ' +
         'light could affect wildlife.',
       clips: [
         {
@@ -293,7 +293,7 @@ export const impacts = {
         },
         {
           file: 'impacts-environment-pearl-ecosystem.mp4',
-          speaker: 'Prof. Kallie Pearl',
+          speaker: 'Dr. Kallie Pearl',
           role: 'Computer Science professor, Lehigh University; Hellertown resident',
           label: 'Personal perspective',
           title: 'Effects on wildlife',

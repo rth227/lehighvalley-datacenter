@@ -11,7 +11,7 @@ export default function Community() {
   return (
     <div id="community-response">
       <section className="section section--tinted" aria-labelledby="community-title">
-        <div className="wrap narrow">
+        <div className="wrap community-intro">
           <h2 id="community-title">{community.title}</h2>
           <p className="lead">{community.intro}</p>
         </div>
@@ -32,6 +32,10 @@ export default function Community() {
                 <figcaption>
                   <strong>{v.name}</strong>
                   <span>{v.role}</span>
+                  {/* only set in translated languages */}
+                  {content.site.translatedQuote && (
+                    <span className="translated-note">{content.site.translatedQuote}</span>
+                  )}
                 </figcaption>
                 {v.why && <p className="voice-why">{v.why}</p>}
               </figure>

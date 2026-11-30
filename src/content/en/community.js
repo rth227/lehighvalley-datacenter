@@ -8,7 +8,7 @@ export const community = {
   voices: [
     // quotes from docs/interviews; filler words and stutters cleaned up, "..." marks skipped words
     { quote: 'I believe that technology is good. Actually, it can be great. It can be very beneficial to our lives as long as we don’t rush into it.', name: 'Dr. Farrah Moazeni', role: 'Assistant Professor, Civil and Environmental Engineering, Lehigh University', why: 'Human-centered AI isn’t about stopping technology. It’s about moving at a pace that gives communities time to study the impacts and prepare.' },
-    { quote: 'Should I really be requiring this tool that I know has these implications? Should I be encouraging a classroom of people to be using it all at the same time, and not thinking about the energy usage on top of it?', name: 'Prof. Kallie Pearl', role: 'Computer Science professor, Lehigh University, on using AI in her classes', why: 'Every AI prompt has a real-world cost in energy and water. Thinking about who pays that cost, even in everyday use, is at the heart of human-centered AI.' },
+    { quote: 'Should I really be requiring this tool that I know has these implications? Should I be encouraging a classroom of people to be using it all at the same time, and not thinking about the energy usage on top of it?', name: 'Dr. Kallie Pearl', role: 'Computer Science professor, Lehigh University, on using AI in her classes', why: 'Every AI prompt has a real-world cost in energy and water. Thinking about who pays that cost, even in everyday use, is at the heart of human-centered AI.' },
     { quote: 'Large, financially resourced entities come into really small communities with all kinds of top-notch legal teams, while local communities are often pretty limited. They have a lot of volunteers doing part-time governance.', name: 'Dr. Christopher Borick', role: 'Professor of Political Science, Lehigh University', why: 'When the people building AI infrastructure have far more resources than the towns deciding on it, residents’ voices can get drowned out. Human-centered AI means leveling that playing field.' },
     { quote: 'It is very much the move fast and break things mentality. They’re trying to get these built as quickly as possible.', name: 'Julius Burns', role: 'Steering committee, Lehigh Valley DSA (Democratic Socialists of America)', why: '“Move fast and break things” is a famous tech-industry motto. He’s asking whether that speed leaves room for the people who live next to what gets built.' },
     { quote: 'I think that what’s really exciting about this issue is that it really does unite both sides.', name: 'Meg', role: 'Neighborhood resident, interviewed at the Bethlehem City Council meeting', why: 'Concerns about data centers cross party lines. That common ground gives communities a stronger voice in how AI is built.' },
@@ -29,12 +29,12 @@ export const community = {
     {
       // cut from pearlinterviewedited.mp4, 4:47 to 5:21
       file: 'community-pearl-electric-bill.mp4',
-      speaker: 'Prof. Kallie Pearl',
+      speaker: 'Dr. Kallie Pearl',
       role: 'Computer Science professor, Lehigh University; Hellertown resident',
       label: 'Personal perspective',
       title: 'What residents need to know',
       note:
-        'Prof. Pearl talks about how rising costs affect her household and why she thinks residents need clear, ' +
+        'Dr. Pearl talks about how rising costs affect her household and why she thinks residents need clear, ' +
         'honest information about new projects. The costs she mentions are her own experience, not a measured ' +
         'figure for the area.',
       // from docs/interviews/pearl.txt, with filler words trimmed. check against the recording.

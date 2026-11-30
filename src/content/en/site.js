@@ -17,6 +17,12 @@ export const site = {
     { path: '/about', label: 'About us' },
   ],
 
+  navLabel: 'Main',
+  createdBy: 'Created by',
+  timelineLegendLabel: 'Legend',
+  impactsTopicsLabel: 'Topics on this page',
+  headshotAlt: 'Headshot of',
+
   clipTranscript: 'Read the transcript',
 
   languageLabel: 'Language',
