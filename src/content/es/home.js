@@ -24,7 +24,8 @@ export const home = {
   documentaryBody:
     'Además de este sitio web, nuestro equipo hizo un documental corto con las entrevistas que grabamos a ' +
     'residentes de Bethlehem, organizadores locales y profesores de Lehigh.',
-  documentaryPlaceholder: 'El documental estará disponible pronto',
+  documentaryVideoId: 'lIZx40EjWIQ',
+  documentaryVideoTitle: 'Impacto de los centros de datos en Bethlehem, un documental estudiantil',
 
   timelineTitle: 'Cronología de los hechos',
   timelineBody:

@@ -25,7 +25,9 @@ export const home = {
   documentaryBody:
     'Alongside this website, our team made a short documentary from the interviews we recorded with ' +
     'Bethlehem residents, local organizers, and Lehigh professors.',
-  documentaryPlaceholder: 'Documentary coming soon',
+  // YouTube video ID from https://www.youtube.com/watch?v=lIZx40EjWIQ
+  documentaryVideoId: 'lIZx40EjWIQ',
+  documentaryVideoTitle: 'Data Center Impact on Bethlehem, a student documentary',
 
   timelineTitle: 'Timeline of events',
   timelineBody:

@@ -247,6 +247,10 @@ main:focus { outline: none; }
   .split-side { position: sticky; top: 9rem; align-self: start; }
 }
 
+/* embedded video (documentary) */
+.video-embed { aspect-ratio: 16 / 9; width: 100%; border-radius: var(--radius-lg); overflow: hidden; background: #000; }
+.video-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
+
 /* media placeholders */
 .media-placeholder {
   margin: 0; width: 100%;

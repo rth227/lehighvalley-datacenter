@@ -1,5 +1,4 @@
 import { useContent } from '../i18n/LanguageContext.jsx';
-import MediaPlaceholder from '../components/MediaPlaceholder.jsx';
 import Timeline from '../components/Timeline.jsx';
 import HeroVideo from '../components/HeroVideo.jsx';
 
@@ -34,8 +33,16 @@ export default function Home() {
             <h2 id="documentary">{home.documentaryTitle}</h2>
             <p>{home.documentaryBody}</p>
           </div>
-          {/* Replace with a YouTube or Vimeo embed when the documentary is finished. */}
-          <MediaPlaceholder kind="video" ratio="16 / 9" large label={home.documentaryPlaceholder} />
+          <div className="video-embed">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${home.documentaryVideoId}`}
+              title={home.documentaryVideoTitle}
+              loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
         </div>
       </section>
 

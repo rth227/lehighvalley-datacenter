@@ -16,7 +16,7 @@
 - [ ] Add photos and video clips
 - [ ] Research and fill in timeline events, with a source for each
 - [ ] Write answers for the "Data centers, explained" questions
-- [ ] Embed the documentary when it's finished
+- [x] Embed the documentary when it's finished
 
 ### Potential impacts
 - [ ] Write the page introduction
